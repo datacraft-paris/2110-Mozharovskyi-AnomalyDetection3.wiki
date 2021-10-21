@@ -2,16 +2,17 @@
 <img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Telecom_ParisTech.png">
 </p>
 
-# Biais des données : symptômes, diagnostics et remèdes
+# MULTIVARIATE AND FUNCTIONAL ANOMALY DETECTION
 
-Cet atelier a été animé par **Nathan Noiry** et **Yannick Guyonvarch**, tous deux post-doctorants de **Télécom Paris**.  
-Il a eu lieu pour la première fois en présentiel et à distance, le 20 mai 2021 dans les locaux de datacrat Paris,
+This workshop was led by **Pavlo Mozharovskyi**, lecturer at **Télécom Paris**.  
+It was built in three parts, over September and October 2021, going from theory to practice through the use of code. It was held both remotely and face-to-face, in the premises of datacraft Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
 <p align="center"> 75005 Paris, FRANCE </p>
 
 
 ---
+
 
 
 ## Présentation de l'intervenant
