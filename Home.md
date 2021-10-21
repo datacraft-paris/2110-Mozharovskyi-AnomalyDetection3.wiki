@@ -23,10 +23,10 @@ You can find way more information about Pavlo on his website [web](https://perso
 
 
 ## Presentation of the workshop
-Cet atelier a donné lieu à un article publié dans la rubrique Binaire du Monde ; vous pouvez le consulter [ici](https://www.lemonde.fr/blog/binaire/2021/03/23/lartisanat-de-la-science-des-donnees-avec-datacraft/).  
+Anomaly detection (Chandola et al., 2009) is a branch of machine learning which aims at identifying observations that exhibit abnormal behavior. Be it measurement errors, disease development, severe weather, production quality default(s) (items) or failed equipment, financial frauds or crisis events, their on-time identification, isolation and explanation constitute an important task in almost any branch of industry and science.
 
-L’exploitation des données massives a permis de développer des algorithmes d’intelligence artificielle performants dans de nombreux domaines (imagerie médicale, traitement automatique du langage...). Cependant, cette performance repose de manière cruciale sur la qualité des données utilisées lors de la phase d’apprentissage des algorithmes. La notion de biais des données, qui correspond à une inadéquation entre les données d’entraînement et de test, n’est pas sans conséquence et doit être prise au sérieux. Typiquement, la sous- ou sur-représentation d’une certaine frange de la population peut mener à des prises de décision discriminatoires.
+During this workshop, one of these following topic will be discussed :
 
-Dans cet exposé, Nathan et Yannick commenceront par éclaircir cette notion de biais qui recouvre différentes réalités.
-Ils poursuivront en expliquant le processus de formation des biais et en donnant quelques outils pour les détecter.
-Dans une dernière partie, ils présenteront une nouvelle méthode de correction des biais et l’illustreront sur des données simulées.
+* the concept of data depth in both functional and multivariate settings,
+* review most common notion of the depth function (halfspace (Tukey, 1975), projection (Zuo & Sefling,2000), zonoid (Mosler, 2002), spatial depth (Koltchinskii, 1997); integrated (Claeskens et al., 2014) and curve (Lafaye De Micheaux et al., 2020) functional depths, functional isolation forest Staerman et al. (2019)
+* focus on a number of real-world applications ranging from simulated situations to hurricane tracks and brain imaging.
