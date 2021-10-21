@@ -4,8 +4,8 @@
 
 # Biais des données : symptômes, diagnostics et remèdes
 
-Cet atelier a été animé par **Pavlo Mozharovskyi**, maître de conférence à **Télécom Paris**.  
-Il s'est construit en trois parties, sur septembre et octobre 2021, allant de la théorie à la pratique via l'utilisation de code. Il a été tenu à la fois à distance et en présentiel, dans les locaux de datacrat Paris,
+Cet atelier a été animé par **Nathan Noiry** et **Yannick Guyonvarch**, tous deux post-doctorants de **Télécom Paris**.  
+Il a eu lieu pour la première fois en présentiel et à distance, le 20 mai 2021 dans les locaux de datacrat Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
 <p align="center"> 75005 Paris, FRANCE </p>
@@ -15,17 +15,17 @@ Il s'est construit en trois parties, sur septembre et octobre 2021, allant de la
 
 
 ## Présentation de l'intervenant
-Nathan Noiry a réalisé des études de mathématiques à l'ENS de Lyon, puis une thèse dans le domaine des probabilités portant sur les matrices et les graphes aléatoires. Il est aujourd'hui post-doctorant au sein de l'équipe [S2A](https://www.telecom-paris.fr/fr/recherche/laboratoires/laboratoire-traitement-et-communication-de-linformation-ltci/les-equipes-de-recherche/signal-statistique-et-apprentissage-s2a) (Signal, Statistiques et Apprentissage) de Télécom Paris. Ses travaux de recherche se situent à l'interface entre machine learning, statistiques et probabilités, avec un intérêt particulier pour les méthodes de correction des biais des algorithmes. 
-Il fait partie du programme de résidence de datacraft.
+Pavlo is an Associate Professor at Télécom Paris in the [S2A](https://www.telecom-paris.fr/fr/recherche/laboratoires/laboratoire-traitement-et-communication-de-linformation-ltci/les-equipes-de-recherche/signal-statistique-et-apprentissage-s2a) (Signal, Statistiques et Apprentissage) of the Information Processing and Communication Laboratory (LTCI). After having finished his studies at [Kyiv Polytechnic Institute](https://kpi.ua/) in automation control and informatics, he obtained a PhD degree at the [University of Cologne](https://uni-koeln.de/) in 2014, where he conducted research in nonparametric and computational statistics and classification. He has been postdoctoral fellow of the [Centre Henri Lebesgue](https://www.lebesgue.fr/) at [Agrocampus Ouest](https://www.agrocampus-ouest.fr/) in Rennes for a year working on imputation of missing values, and then joined the [CREST](https://crest.science/) laboratory at the National School of Statistics and Information Analysis ([ENSAI](https://ensai.fr/)). His main research interests lie in the areas of data depth, machine learning, computational statistics, robust statistics, explainable AI, multivariate data analysis, functional data analysis, data envelopment analysis.
 
-Vous pouvez trouver plus d'informations sur Nathan en consultant son site [web](https://noiry.perso.math.cnrs.fr/), où vous pouvez notamment retrouver l'ensemble de ses publications scientifiques, suivre certains de ses travaux sur son compte [GitHub](https://github.com/NathanNoiry) et son compte [LinkedIn](https://www.linkedin.com/in/nathan-noiry-9a7046157/).
+
+You can find way more information about Pavlo on his website [web](https://perso.telecom-paristech.fr/mozharovskyi/), where you can find all his scientific publications, follow some of his work on his [GitHub](https://github.com/pavlomozharovskyi) account and his [LinkedIn](https://www.linkedin.com/in/pavlomozharovskyi/) account.
 
 
 ## Présentation de l'atelier
-Anomaly detection (Chandola et al., 2009) is a branch of machine learning which aims at identifying observations that exhibit abnormal behavior. Be it measurement errors, disease development, severe weather, production quality default(s) (items) or failed equipment, financial frauds or crisis events, their on-time identification, isolation and explanation constitute an important task in almost any branch of industry and science.
+Cet atelier a donné lieu à un article publié dans la rubrique Binaire du Monde ; vous pouvez le consulter [ici](https://www.lemonde.fr/blog/binaire/2021/03/23/lartisanat-de-la-science-des-donnees-avec-datacraft/).  
 
-During this workshop, one of these following topic will be discussed :
+L’exploitation des données massives a permis de développer des algorithmes d’intelligence artificielle performants dans de nombreux domaines (imagerie médicale, traitement automatique du langage...). Cependant, cette performance repose de manière cruciale sur la qualité des données utilisées lors de la phase d’apprentissage des algorithmes. La notion de biais des données, qui correspond à une inadéquation entre les données d’entraînement et de test, n’est pas sans conséquence et doit être prise au sérieux. Typiquement, la sous- ou sur-représentation d’une certaine frange de la population peut mener à des prises de décision discriminatoires.
 
-* the concept of data depth in both functional and multivariate settings,
-* review most common notion of the depth function (halfspace (Tukey, 1975), projection (Zuo & Sefling,2000), zonoid (Mosler, 2002), spatial depth (Koltchinskii, 1997); integrated (Claeskens et al., 2014) and curve (Lafaye De Micheaux et al., 2020) functional depths, functional isolation forest Staerman et al. (2019)
-* focus on a number of real-world applications ranging from simulated situations to hurricane tracks and brain imaging.
+Dans cet exposé, Nathan et Yannick commenceront par éclaircir cette notion de biais qui recouvre différentes réalités.
+Ils poursuivront en expliquant le processus de formation des biais et en donnant quelques outils pour les détecter.
+Dans une dernière partie, ils présenteront une nouvelle méthode de correction des biais et l’illustreront sur des données simulées.
